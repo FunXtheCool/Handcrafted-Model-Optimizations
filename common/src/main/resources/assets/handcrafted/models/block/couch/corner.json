@@ -1,7 +1,7 @@
 {
 	"credit": "Made with Blockbench",
 	"parent": "handcrafted:block/base/couch_block",
-  	"render_type": "cutout",
+	"render_type": "cutout",
 	"texture_size": [128, 128],
 	"textures": {
 		"0": "#wood",
@@ -30,8 +30,7 @@
 				"east": {"uv": [12, 8.375, 10.25, 10.25], "texture": "#1"},
 				"south": {"uv": [8, 8.375, 7.5, 10.25], "texture": "#1"},
 				"west": {"uv": [9.75, 8.375, 8, 10.25], "texture": "#1"},
-				"up": {"uv": [8, 8.375, 9.75, 7.875], "rotation": 270, "texture": "#1"},
-				"down": {"uv": [9.75, 7.875, 11.5, 8.375], "rotation": 90, "texture": "#1"}
+				"up": {"uv": [8, 8.375, 9.75, 7.875], "rotation": 270, "texture": "#1"}
 			}
 		},
 		{
@@ -43,8 +42,7 @@
 				"east": {"uv": [9.75, 8.375, 10.25, 10.25], "texture": "#1"},
 				"south": {"uv": [8, 8.375, 9.75, 10.25], "texture": "#1"},
 				"west": {"uv": [7.5, 8.375, 8, 10.25], "texture": "#1"},
-				"up": {"uv": [9.75, 8.375, 8, 7.875], "rotation": 180, "texture": "#1"},
-				"down": {"uv": [11.5, 7.875, 9.75, 8.375], "rotation": 180, "texture": "#1"}
+				"up": {"uv": [9.75, 8.375, 8, 7.875], "rotation": 180, "texture": "#1"}
 			}
 		},
 		{
@@ -56,8 +54,7 @@
 				"east": {"uv": [9.75, 8.375, 10.25, 10.25], "texture": "#0"},
 				"south": {"uv": [8, 8.375, 9.75, 10.25], "texture": "#0"},
 				"west": {"uv": [7.5, 8.375, 8, 10.25], "texture": "#0"},
-				"up": {"uv": [9.75, 8.375, 8, 7.875], "rotation": 180, "texture": "#0"},
-				"down": {"uv": [11.5, 7.875, 9.75, 8.375], "rotation": 180, "texture": "#0"}
+				"up": {"uv": [9.75, 8.375, 8, 7.875], "rotation": 180, "texture": "#0"}
 			}
 		},
 		{
@@ -82,8 +79,7 @@
 				"east": {"uv": [12, 8.375, 10.25, 10.25], "texture": "#0"},
 				"south": {"uv": [8, 8.375, 7.5, 10.25], "texture": "#0"},
 				"west": {"uv": [9.75, 8.375, 8, 10.25], "texture": "#0"},
-				"up": {"uv": [8, 8.375, 9.75, 7.875], "rotation": 270, "texture": "#0"},
-				"down": {"uv": [9.75, 7.875, 11.5, 8.375], "rotation": 90, "texture": "#0"}
+				"up": {"uv": [8, 8.375, 9.75, 7.875], "rotation": 270, "texture": "#0"}
 			}
 		}
 	],
@@ -99,7 +95,7 @@
 				{
 					"name": "cushion",
 					"origin": [8, 1, 2],
-					"color": 0,
+							"color": 0,
 					"children": [3, 4, 5]
 				}
 			]

@@ -1,6 +1,6 @@
 {
-	"parent": "block/block",
 	"credit": "Made with Blockbench",
+	"parent": "block/block",
 	"render_type": "cutout",
 	"texture_size": [64, 64],
 	"textures": {
@@ -13,7 +13,6 @@
 			"rotation": {"angle": 0, "axis": "y", "origin": [6, -4, 8]},
 			"faces": {
 				"north": {"uv": [1.5, 10, 5, 10.25], "texture": "#0"},
-				"east": {"uv": [0, 10, 1.5, 10.25], "texture": "#0"},
 				"south": {"uv": [6.5, 10, 10, 10.25], "texture": "#0"},
 				"west": {"uv": [5, 10, 6.5, 10.25], "texture": "#0"},
 				"up": {"uv": [5, 10, 1.5, 8.5], "texture": "#0"},
@@ -29,7 +28,6 @@
 				"east": {"uv": [0, 7, 2, 8.5], "texture": "#0"},
 				"south": {"uv": [4.75, 7, 5.5, 8.5], "texture": "#0"},
 				"west": {"uv": [2.75, 7, 4.75, 8.5], "texture": "#0"},
-				"up": {"uv": [2.75, 7, 2, 5], "texture": "#0"},
 				"down": {"uv": [3.5, 5, 2.75, 7], "texture": "#0"}
 			}
 		},
