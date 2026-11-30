@@ -1,4 +1,5 @@
-{	"parent": "handcrafted:block/base/bed_block",
+{
+	"parent": "handcrafted:block/base/bed_block",
 	"render_type": "cutout",
 	"texture_size": [128, 128],
 	"textures": {
@@ -22,8 +23,6 @@
 			"to": [12, 7, 14],
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, 1.75, 7]},
 			"faces": {
-				"north": {"uv": [3.25, 0.125, 1.75, 0.75], "texture": "#0"},
-				"east": {"uv": [0.125, 0.125, 0, 0.75], "texture": "#0"},
 				"south": {"uv": [1.625, 0.125, 0.125, 0.75], "texture": "#0"},
 				"west": {"uv": [1.75, 0.125, 1.625, 0.75], "texture": "#0"},
 				"down": {"uv": [1.625, 0, 3.125, 0.125], "rotation": 180, "texture": "#0"}
@@ -35,7 +34,6 @@
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, 1.75, 7]},
 			"faces": {
 				"north": {"uv": [8.25, 4, 6.75, 5.5], "texture": "#0"},
-				"east": {"uv": [5, 4, 4.75, 5.5], "texture": "#0"},
 				"south": {"uv": [6.5, 4, 5, 5.5], "texture": "#0"},
 				"west": {"uv": [6.75, 4, 6.5, 5.5], "texture": "#0"},
 				"down": {"uv": [6.5, 3.75, 8, 4], "rotation": 180, "texture": "#0"}

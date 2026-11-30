@@ -6,7 +6,7 @@
 	"textures": {
 		"0": "handcrafted:block/trophy/large_trophy_wall",
 		"1": "handcrafted:block/trophy/skeleton",
-		"2": "minecraft:item/bow",
+		"2": "item/bow",
 		"particle": "handcrafted:block/trophy/skeleton"
 	},
 	"elements": [
@@ -30,7 +30,6 @@
 				"east": {"uv": [4, 10, 5, 16], "texture": "#1"},
 				"south": {"uv": [8, 10, 10, 16], "texture": "#1"},
 				"west": {"uv": [7, 10, 8, 16], "texture": "#1"},
-				"up": {"uv": [0, 0, 8, 4], "texture": "#1"},
 				"down": {"uv": [7, 8, 8, 10], "texture": "#1"}
 			}
 		},
@@ -89,8 +88,7 @@
 				"north": {"uv": [8.5, 1, 9.5, 12], "texture": "#0"},
 				"east": {"uv": [8.5, 1, 9.5, 12], "texture": "#0"},
 				"south": {"uv": [8.5, 1, 9.5, 12], "texture": "#0"},
-				"west": {"uv": [9.5, 1, 8.5, 12], "texture": "#0"},
-				"up": {"uv": [0.5, 8, 1.5, 9], "texture": "#1"}
+				"west": {"uv": [9.5, 1, 8.5, 12], "texture": "#0"}
 			}
 		},
 		{
@@ -167,7 +165,6 @@
 				"east": {"uv": [0.5, 4, 1.5, 5], "texture": "#0"},
 				"south": {"uv": [1.5, 5.5, 5.5, 6.5], "texture": "#0"},
 				"west": {"uv": [1, 2, 2, 3], "texture": "#0"},
-				"up": {"uv": [2, 2, 6, 3], "texture": "#0"},
 				"down": {"uv": [2, 4, 6, 5], "texture": "#0"}
 			}
 		}

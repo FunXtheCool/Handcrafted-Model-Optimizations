@@ -5,7 +5,7 @@
 	"texture_size": [64, 128],
 	"textures": {
 		"0": "handcrafted:block/trophy/witch_trophy",
-		"particle": "minecraft:block/stone"
+		"particle": "block/stone"
 	},
 	"elements": [
 		{
@@ -41,8 +41,7 @@
 			"faces": {
 				"north": {"uv": [8, 4, 9, 4.5], "texture": "#0"},
 				"east": {"uv": [7, 4, 8, 4.5], "texture": "#0"},
-				"south": {"uv": [10, 4, 11, 4.5], "texture": "#0"},
-				"west": {"uv": [9, 4, 10, 4.5], "texture": "#0"}
+				"south": {"uv": [10, 4, 11, 4.5], "texture": "#0"}
 			}
 		},
 		{
@@ -51,7 +50,6 @@
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
 				"north": {"uv": [8, 4, 9, 4.5], "texture": "#0"},
-				"east": {"uv": [7, 4, 8, 4.5], "texture": "#0"},
 				"south": {"uv": [10, 4, 11, 4.5], "texture": "#0"},
 				"west": {"uv": [9, 4, 10, 4.5], "texture": "#0"}
 			}
@@ -185,7 +183,7 @@
 			"name": "hat3",
 			"from": [6.33391, 40.75847, 11.05656],
 			"to": [7.33391, 42.75847, 12.05656],
-			"rotation": {"angle": 12.5, "axis": "x", "origin": [6.83391, 41.75847, 11.55656]},
+			"rotation": {"angle": 22.5, "axis": "x", "origin": [6.83391, 41.75847, 11.55656]},
 			"faces": {
 				"north": {"uv": [0.25, 10, 0.5, 10.25], "texture": "#0"},
 				"east": {"uv": [0, 10, 0.25, 10.25], "texture": "#0"},

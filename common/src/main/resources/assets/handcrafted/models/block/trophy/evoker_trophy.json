@@ -5,7 +5,7 @@
 	"texture_size": [128, 128],
 	"textures": {
 		"0": "handcrafted:block/trophy/evoker_trophy",
-		"particle": "minecraft:block/stone"
+		"particle": "block/stone"
 	},
 	"elements": [
 		{
@@ -52,8 +52,7 @@
 			"faces": {
 				"north": {"uv": [0.5, 7.5, 1, 8], "texture": "#0"},
 				"east": {"uv": [0, 7.5, 0.5, 8], "texture": "#0"},
-				"south": {"uv": [1.5, 7.5, 2, 8], "texture": "#0"},
-				"down": {"uv": [1.5, 7, 1, 7.5], "texture": "#0"}
+				"south": {"uv": [1.5, 7.5, 2, 8], "texture": "#0"}
 			}
 		},
 		{
@@ -63,8 +62,7 @@
 			"faces": {
 				"north": {"uv": [7, 2, 7.5, 2.5], "texture": "#0"},
 				"south": {"uv": [8, 2, 8.5, 2.5], "texture": "#0"},
-				"west": {"uv": [7.5, 2, 8, 2.5], "texture": "#0"},
-				"down": {"uv": [8, 1.5, 7.5, 2], "texture": "#0"}
+				"west": {"uv": [7.5, 2, 8, 2.5], "texture": "#0"}
 			}
 		},
 		{
@@ -180,10 +178,7 @@
 			"rotation": {"angle": 22.5, "axis": "z", "origin": [21, 23, 12]},
 			"faces": {
 				"north": {"uv": [0.25, 0.25, 0.75, 0.75], "texture": "#0"},
-				"east": {"uv": [0, 0.25, 0.25, 0.75], "texture": "#0"},
 				"south": {"uv": [1, 0.25, 1.5, 0.75], "texture": "#0"},
-				"west": {"uv": [0.75, 0.25, 1, 0.75], "texture": "#0"},
-				"up": {"uv": [0.75, 0.25, 0.25, 0], "texture": "#0"},
 				"down": {"uv": [1.25, 0, 0.75, 0.25], "texture": "#0"}
 			}
 		},
@@ -206,7 +201,6 @@
 			"rotation": {"angle": 22.5, "axis": "z", "origin": [21, 23, 12]},
 			"faces": {
 				"north": {"uv": [3, 2.25, 3.25, 2.75], "texture": "#0"},
-				"east": {"uv": [2.75, 2.25, 3, 2.75], "texture": "#0"},
 				"south": {"uv": [3.5, 2.25, 3.75, 2.75], "texture": "#0"},
 				"west": {"uv": [3.25, 2.25, 3.5, 2.75], "texture": "#0"},
 				"up": {"uv": [3.25, 2.25, 3, 2], "texture": "#0"},
@@ -221,7 +215,6 @@
 				"north": {"uv": [2.25, 7.25, 2.5, 7.75], "texture": "#0"},
 				"east": {"uv": [2, 7.25, 2.25, 7.75], "texture": "#0"},
 				"south": {"uv": [2.75, 7.25, 3, 7.75], "texture": "#0"},
-				"west": {"uv": [2.5, 7.25, 2.75, 7.75], "texture": "#0"},
 				"up": {"uv": [2.5, 7.25, 2.25, 7], "texture": "#0"},
 				"down": {"uv": [2.75, 7, 2.5, 7.25], "texture": "#0"}
 			}
