@@ -1,9 +1,0 @@
-{
-  "values": [
-    "minecraft:chest",
-    {
-      "id": "#c:chests",
-      "required": false
-    }
-  ]
-}
