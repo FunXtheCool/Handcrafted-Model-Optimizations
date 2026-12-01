@@ -1,7 +1,7 @@
 {
 	"credit": "Made with Blockbench",
 	"parent": "handcrafted:block/base/couch_block",
-  	"render_type": "cutout",
+	"render_type": "cutout",
 	"texture_size": [128, 128],
 	"textures": {
 		"0": "#wood",
@@ -11,14 +11,13 @@
 		{
 			"from": [0, 0, 0],
 			"to": [16, 5, 14],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"north": {"uv": [7.5, 9.625, 5.5, 10.25], "texture": "#1"},
-				"east": {"uv": [1.75, 9.625, 0, 10.25], "texture": "#1"},
+				"north": {"uv": [7.5, 9.625, 5.5, 10.25], "texture": "#1", "cullface": "north"},
+				"east": {"uv": [1.75, 9.625, 0, 10.25], "texture": "#1", "cullface": "east"},
 				"south": {"uv": [3.75, 9.625, 1.75, 10.25], "texture": "#1"},
-				"west": {"uv": [5.5, 9.625, 3.75, 10.25], "texture": "#1"},
+				"west": {"uv": [5.5, 9.625, 3.75, 10.25], "texture": "#1", "cullface": "west"},
 				"up": {"uv": [1.75, 9.625, 3.75, 7.875], "rotation": 180, "texture": "#1"},
-				"down": {"uv": [3.75, 7.875, 5.75, 9.625], "rotation": 180, "texture": "#1"}
+				"down": {"uv": [3.75, 7.875, 5.75, 9.625], "rotation": 180, "texture": "#1", "cullface": "down"}
 			}
 		},
 		{
@@ -30,8 +29,7 @@
 				"east": {"uv": [5, 6, 4.5, 7.875], "texture": "#1"},
 				"south": {"uv": [6.875, 6, 5, 7.875], "texture": "#1"},
 				"west": {"uv": [7.375, 6, 6.875, 7.875], "texture": "#1"},
-				"up": {"uv": [5, 6, 6.875, 5.5], "rotation": 180, "texture": "#1"},
-				"down": {"uv": [6.875, 5.5, 8.75, 6], "rotation": 180, "texture": "#1"}
+				"up": {"uv": [5, 6, 6.875, 5.5], "rotation": 180, "texture": "#1"}
 			}
 		},
 		{
@@ -63,14 +61,13 @@
 		{
 			"from": [0, 0, 0],
 			"to": [16, 5, 14],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
 			"faces": {
-				"north": {"uv": [7.5, 9.625, 5.5, 10.25], "texture": "#0"},
-				"east": {"uv": [1.75, 9.625, 0, 10.25], "texture": "#0"},
+				"north": {"uv": [7.5, 9.625, 5.5, 10.25], "texture": "#0", "cullface": "north"},
+				"east": {"uv": [1.75, 9.625, 0, 10.25], "texture": "#0", "cullface": "east"},
 				"south": {"uv": [3.75, 9.625, 1.75, 10.25], "texture": "#0"},
-				"west": {"uv": [5.5, 9.625, 3.75, 10.25], "texture": "#0"},
+				"west": {"uv": [5.5, 9.625, 3.75, 10.25], "texture": "#0", "cullface": "west"},
 				"up": {"uv": [1.75, 9.625, 3.75, 7.875], "rotation": 180, "texture": "#0"},
-				"down": {"uv": [3.75, 7.875, 5.75, 9.625], "rotation": 180, "texture": "#0"}
+				"down": {"uv": [3.75, 7.875, 5.75, 9.625], "rotation": 180, "texture": "#0", "cullface": "down"}
 			}
 		},
 		{
@@ -82,8 +79,7 @@
 				"east": {"uv": [5, 6, 4.5, 7.875], "texture": "#0"},
 				"south": {"uv": [6.875, 6, 5, 7.875], "texture": "#0"},
 				"west": {"uv": [7.375, 6, 6.875, 7.875], "texture": "#0"},
-				"up": {"uv": [5, 6, 6.875, 5.5], "rotation": 180, "texture": "#0"},
-				"down": {"uv": [6.875, 5.5, 8.75, 6], "rotation": 180, "texture": "#0"}
+				"up": {"uv": [5, 6, 6.875, 5.5], "rotation": 180, "texture": "#0"}
 			}
 		}
 	],
@@ -99,7 +95,7 @@
 				{
 					"name": "cushion",
 					"origin": [12, 5, 10],
-					"color": 0,
+							"color": 0,
 					"children": [3, 4, 5]
 				}
 			]

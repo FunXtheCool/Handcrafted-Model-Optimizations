@@ -13,7 +13,6 @@
 			"faces": {
 				"north": {"uv": [1, 6, 3, 10], "texture": "#0"},
 				"east": {"uv": [0, 6, 1, 10], "texture": "#0"},
-				"south": {"uv": [4, 6, 6, 10], "texture": "#0"},
 				"west": {"uv": [3, 6, 4, 10], "texture": "#0"},
 				"up": {"uv": [3, 6, 1, 5], "texture": "#0"},
 				"down": {"uv": [5, 5, 3, 6], "texture": "#0"}
