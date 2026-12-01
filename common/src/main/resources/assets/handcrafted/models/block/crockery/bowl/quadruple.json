@@ -1,4 +1,5 @@
 {
+	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"parent": "block/block",
 	"render_type": "cutout",
@@ -18,7 +19,7 @@
 				"south": {"uv": [12, 4, 16, 6], "texture": "#0"},
 				"west": {"uv": [8, 4, 12, 6], "texture": "#0"},
 				"up": {"uv": [8, 4, 4, 0], "texture": "#0"},
-				"down": {"uv": [12, 0, 8, 4], "texture": "#0"}
+				"down": {"uv": [12, 0, 8, 4], "texture": "#0", "cullface": "down"}
 			}
 		},
 		{
@@ -96,7 +97,7 @@
 				"south": {"uv": [2, 0, 4, 4], "texture": "#0"},
 				"west": {"uv": [4, 0, 8, 4], "texture": "#0"},
 				"up": {"uv": [14, 4, 12, 0], "texture": "#0"},
-				"down": {"uv": [16, 0, 14, 4], "texture": "#0"}
+				"down": {"uv": [16, 0, 14, 4], "texture": "#0", "cullface": "down"}
 			}
 		},
 		{
@@ -117,11 +118,13 @@
 		{
 			"name": "bowls",
 			"origin": [0, 0, 0],
+			"scope": 0,
 			"color": 0,
 			"children": [
 				{
 					"name": "quadruple_bowl",
 					"origin": [0, 0, 0],
+					"scope": 0,
 					"color": 0,
 					"children": [0, 1, 2, 3, 4, 5, 6, 7]
 				}

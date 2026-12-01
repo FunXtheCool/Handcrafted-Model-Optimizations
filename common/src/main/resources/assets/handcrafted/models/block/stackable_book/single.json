@@ -5,9 +5,6 @@
 	"texture_size": [32, 32],
 	"textures": {
 		"0": "#book1",
-		"1": "#book2",
-		"2": "#book3",
-		"3": "#book4",
 		"particle": "#book1"
 	},
 	"elements": [
